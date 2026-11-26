@@ -45,4 +45,4 @@ const hashOut = createHash('sha256').update(back).digest('hex');
 if (hashOut !== hashIn) {
   throw new Error('output hash does not match input hash');
 }
-console.log(`entry.png ${width}x${height} ${data.length} bytes sha256 ${hashOut}`);
+console.log(`entry.png ${width}x${height} ${data.length} bytes sha256 ${hashOut} -> ${dstPath}`);
